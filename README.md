@@ -1,6 +1,6 @@
 # Ultrasonic Sonar System (ATmega2560)
 
-A modular, register-level embedded C ultrasonic sonar system built from scratch on the ATmega2560 without external Arduino libraries
+A modular, embedded C ultrasonic sonar system built from scratch on the ATmega2560 without external Arduino libraries
 
 Demo Video:
 
