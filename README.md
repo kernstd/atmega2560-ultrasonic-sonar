@@ -3,7 +3,7 @@
 A modular, embedded C ultrasonic sonar system built from scratch on the ATmega2560 without external Arduino libraries
 
 Demo Video:
-
+https://www.youtube.com/watch?v=WdAjuXAY4Cs
 
 Features & Architecture:
 - Ultrasonic Ranging (ultrasonic.c, ultrasonic_timer.c): Uses Timer4 Input Capture (TIMER4_CAPT_vect on ICP4 / Pin D49) at 0.5 us resolution (1/8 prescaler) to mark rising and falling ECHO edges in the background. Uses volatile state variables and resets edge state automatically in case a wire disconnects live  
