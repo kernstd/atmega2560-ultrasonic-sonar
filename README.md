@@ -13,9 +13,9 @@ Features:
 
 
 Hardware Architecture & Verification:
-- Verified servo signal pin input impedance before connecting using a 1k series resistor and DMM.
-- Calibrated SG90 PWM pulse endpoints (900-4800 ticks) to maximize sweep range without stalling against mechanical stops.
-- Tested live fault recovery by disconnecting and reconnecting ECHO/TRIG leads during active sweeps.
+- Verified servo signal pin input impedance before connecting using a 1k series resistor and DMM
+- Calibrated SG90 PWM pulse endpoints (900-4800 ticks) to maximize sweep range without stalling against mechanical stops
+- Tested live fault recovery by disconnecting and reconnecting ECHO/TRIG leads during active sweeps
 
 
 Pinout & Registers:
