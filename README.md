@@ -18,7 +18,7 @@ Hardware Architecture & Verification:
 - Tested live fault recovery by disconnecting and reconnecting ECHO/TRIG leads during active sweeps.
 
 
-Hardware Pinout & Registers:
+Pinout & Registers:
 - SG90 Servo -> Pin D11 (PB5 / OC1A) -> Timer1 Fast PWM (DDRB, TCCR1A, TCCR1B, ICR1, OCR1A)
 - HC-SR04 TRIG -> Pin D45 (PL4) -> GPIO 10 us Output Pulse (DDRL, PORTL)
 - HC-SR04 ECHO -> Pin D49 (PL0 / ICP4) -> Timer4 Input Capture ISR (TCCR4B, ICR4, TIMSK4, TIFR4)
