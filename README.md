@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=WdAjuXAY4Cs
 Features:
 - Ultrasonic Ranging (ultrasonic.c, timer.c): Uses Timer4 Input Capture (TIMER4_CAPT_vect on ICP4 / Pin D49) at 0.5 us resolution (1/8 prescaler) to mark rising and falling ECHO edges in the background. Uses volatile state variables and resets edge state automatically in case a wire disconnects live  
 - Calibrated 50 Hz PWM Servo (servo.c): Configures Timer1 in Fast PWM Mode 14 (ICR1 = 39999 for a 20 ms period) on OC1A (Pin D11), calibrated to the SG90 servo's physical stops (900 to 4800 ticks at 0.5 us resolution)
-- Potentiometer Speed Control (potentiometer.c): Reads a 1k potentiometer on ADC0 (Pin A0) to adjust sweep speed in real time
+- Potentiometer Speed Control (potentiometer.c): Reads a 10k potentiometer on ADC0 (Pin A0) to adjust sweep speed in real time
 - UART Telemetry (uart.c): 9600-baud USART0 driver streaming live angle and distance readings to the terminal
 
 
